@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lobby - Tarea Final Benjamín</title>
+    <!-- Estilos compartidos con la misma paleta -->
+    <link rel="stylesheet" href="css/Auditoria.css">
+    <style>
+        /* Estilos específicos y modernos para centrar el lobby y la tabla de 1x5 */
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            justify-content: space-between;
+        }
+
+        .lobby-container {
+            max-width: 1100px;
+            width: 100%;
+            margin: auto;
+            padding: 2rem 1.5rem;
+            text-align: center;
+        }
+
+        .lobby-title {
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+            font-size: 2rem;
+        }
+
+        .lobby-subtitle {
+            color: var(--text-main);
+            margin-bottom: 2.5rem;
+            font-size: 1.1rem;
+        }
+
+        /* Contenedor de la tabla para que sea responsiva */
+        .table-wrapper {
+            overflow-x: auto;
+            background: var(--bg-card);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border-color);
+        }
+
+        .lobby-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        .lobby-table th, 
+        .lobby-table td {
+            padding: 1.25rem 1rem;
+            border: 1px solid var(--border-color);
+        }
+
+        .lobby-table th {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .lobby-table td {
+            background-color: #f8fafc;
+            transition: background 0.25s ease;
+        }
+
+        .lobby-table td:hover {
+            background-color: #f0f9ff;
+        }
+
+        /* Estilo de los botones dentro de la tabla de 1x5 */
+        .lobby-link {
+            display: inline-block;
+            background-color: var(--accent);
+            color: white;
+            text-decoration: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .lobby-link:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .lobby-link.disabled {
+            background-color: #cbd5e1;
+            pointer-events: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-color);
+            background: var(--bg-card);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabecera del Lobby -->
+    <header class="top-bar">
+        <div class="header-title" style="position: static;">
+            <h1>Portal de Tareas</h1>
+            <p>Panel de Control y Navegación Principal</p>
+        </div>
+    </header>
+
+    <!-- Contenido Central con la Tabla de 1x5 -->
+    <main class="lobby-container">
+        <h2 class="lobby-title">Bienvenido!</h2>
+        <p class="lobby-subtitle">Selecciona una pestaña o sección para acceder al contenido correspondiente:</p>
+
+        <div class="table-wrapper">
+            <table class="lobby-table">
+                <thead>
+                    <tr>
+                        <th>Sección 1</th>
+                        <th>Sección 2</th>
+                        <th>Sección 3</th>
+                        <th>Sección 4</th>
+                        <th>Sección 5</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <!-- Columna 1: Enlace directo a tu página de auditoría -->
+                        <td>
+                            <strong>Auditoría de Sistemas</strong><br><br>
+                            <a href="pages/Auditoria.html" class="lobby-link">Abrir Pestaña</a>
+                        </td>
+                        <!-- Columna 2 -->
+                         <td>
+                            <strong>Controles en Auditoría</strong><br><br>
+                            <a href="pages/Controles.html" class="lobby-link">Abrir Pestaña</a>
+                         </td>
+                        <!-- Columna 3 -->
+                        <td>
+                            <strong>Seguridad Física y Personal</strong><br><br>
+                            <a href="pages/SegFisica.html" class="lobby-link">Abrir Pestaña</a>
+                        </td>
+                        <!-- Columna 4 -->
+                        <td>
+                            <strong>Seguridad de Datos y Software</strong><br><br>
+                            <a href="pages/Datos.html" class="lobby-link">Abrir Pestaña</a>
+                        </td>
+                        <!-- Columna 5 -->
+                        <td>
+                            <strong>Programas y Caso Práctico</strong><br><br>
+                            <a href="pages/Final.html" class="lobby-link">Abrir Pestaña</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Tarea Final Benjamín &copy; 2026 - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

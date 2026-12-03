@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auditoría de Sistemas - Portal Informativo</title>
+    <!-- Ruta actualizada saliendo de 'pages' hacia 'css' -->
+    <link rel="stylesheet" href="../css/Auditoria.css">
+</head>
+<body>
+
+    <!-- Barra superior para volver al Lobby -->
+    <header class="top-bar">
+        <!-- Ruta actualizada para volver al index.html que está en la raíz -->
+        <a href="../index.html" class="btn-volver">← Volver al Lobby</a>
+        <div class="header-title">
+            <h1>Auditoría de Sistemas</h1>
+            <p>Seguridad, Control y Protección de la Información</p>
+        </div>
+    </header>
+
+    <!-- Navegación por pestañas internas -->
+    <nav class="tabs-nav" aria-label="Secciones de Auditoría">
+        <button class="tab-btn active" data-target="sec-intro">1. Introducción y Pilares</button>
+        <button class="tab-btn" data-target="sec-riesgos">2. Riesgos y Roles</button>
+        <button class="tab-btn" data-target="sec-controles">3. Controles y Fraude</button>
+        <button class="tab-btn" data-target="sec-politicas">4. Políticas y Recomendaciones</button>
+        <button class="tab-btn" data-target="sec-conclusion">5. Capacitación y Conclusión</button>
+    </nav>
+
+    <!-- Contenedor Principal -->
+    <main class="container">
+
+        <!-- PESTAÑA 1: INTRODUCCIÓN Y PILARES -->
+        <section id="sec-intro" class="tab-content active">
+            <div class="card">
+                <h2>Introducción</h2>
+                <img src="../img/1erPunto.jpg" alt="Auditoría de sistemas" class="img-medium">
+                <p>La auditoría de sistemas es un proceso sistemático, independiente y documentado que permite recopilar y evaluar evidencias para determinar si los sistemas de información protegen adecuadamente los recursos tecnológicos, mantienen la integridad de los datos, funcionan eficazmente y cumplen con los objetivos de una organización.</p>
+                <p>Su importancia radica en identificar vulnerabilidades, prevenir incidentes informáticos, mejorar los procesos tecnológicos y garantizar que la información se encuentre protegida.</p>
+            </div>
+
+            <div class="card">
+                <h2>¿Qué es la auditoría de sistemas?</h2>
+                <p>La auditoría de sistemas consiste en evaluar los recursos tecnológicos de una organización para comprobar que funcionan correctamente y cumplen con las medidas de seguridad establecidas.</p>
+                <p>No solamente se encarga de revisar los equipos físicos y programas informáticos, sino también:</p>
+                <ul class="styled-list">
+                    <li>El hardware y software.</li>
+                    <li>Las políticas de seguridad.</li>
+                    <li>Los controles de acceso.</li>
+                    <li>La protección de información.</li>
+                    <li>Los procesos tecnológicos.</li>
+                    <li>El cumplimiento de normas y procedimientos.</li>
+                </ul>
+                <div class="highlight-box">
+                    <strong>Objetivo principal:</strong> Identificar posibles riesgos, detectar irregularidades y proponer mejoras que permitan mantener la seguridad y eficiencia de los sistemas informáticos.
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Principios fundamentales de la seguridad informática</h2>
+                <p>La seguridad de la información se basa en tres principios fundamentales (la tríada CIA). Estos pilares permiten proteger los datos y garantizar su correcto funcionamiento:</p>
+                
+                <div class="grid-3">
+                    <div class="mini-card">
+                        <h3>🔒 Confidencialidad</h3>
+                        <p>Garantiza que la información solamente pueda ser consultada por personas, entidades o procesos autorizados. Su finalidad es evitar filtraciones de datos, accesos indebidos y exposición de información sensible.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>🛡️ Integridad</h3>
+                        <p>Asegura que los datos sean exactos, completos y válidos. Protege la información contra modificaciones, eliminaciones o alteraciones no autorizadas, ya sean ocasionadas por ataques informáticos o errores humanos.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>⚡ Disponibilidad</h3>
+                        <p>Garantiza que los usuarios autorizados puedan acceder oportunamente a la información y los recursos tecnológicos cuando los necesiten. Para mantenerla, se utilizan copias de seguridad, sistemas redundantes y planes de continuidad del negocio.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PESTAÑA 2: RIESGOS Y ROLES -->
+        <section id="sec-riesgos" class="tab-content">
+            <div class="card">
+                <h2>Principales riesgos tecnológicos</h2>
+                <p>En cualquier ambiente computacional existen diferentes riesgos que pueden afectar el funcionamiento de los sistemas y comprometer la seguridad de la información.</p>
+                <div class="risk-grid">
+                    <div class="risk-item">
+                        <h4>🦠 Ataques de malware</h4>
+                        <p>Infecciones ocasionadas por programas maliciosos, como ransomware y troyanos, que pueden robar información, cifrar archivos o comprometer una red informática.</p>
+                    </div>
+                    <div class="risk-item">
+                        <h4>🚫 Accesos no autorizados</h4>
+                        <p>Ocurren cuando personas sin los permisos correspondientes ingresan a sistemas o consultan información privada. Generalmente están relacionados con contraseñas débiles o vulnerabilidades de seguridad.</p>
+                    </div>
+                    <div class="risk-item">
+                        <h4>🖥️ Fallas de hardware</h4>
+                        <p>Daños físicos en componentes tecnológicos, como discos duros, fuentes de alimentación o servidores, que pueden ocasionar interrupciones y pérdida de información.</p>
+                    </div>
+                    <div class="risk-item">
+                        <h4>🤦 Errores humanos</h4>
+                        <p>Acciones accidentales o incorrectas, como eliminar archivos importantes, realizar malas configuraciones de red o compartir credenciales mediante ataques de phishing.</p>
+                    </div>
+                    <div class="risk-item">
+                        <h4>🔌 Interrupciones eléctricas</h4>
+                        <p>Los apagones repentinos pueden ocasionar daños en los equipos, corrupción de bases de datos y pérdida de información si no existen sistemas de respaldo eléctrico.</p>
+                    </div>
+                </div>
+                <img src="../img/2doPunto.jpg" alt="Diferencia entre Administrador y Auditor" class="img-medium">
+            </div>
+
+            <div class="card">
+                <h2>Diferencia entre Administrador y Auditor de sistemas</h2>
+                <p>Aunque ambos profesionales trabajan con recursos tecnológicos, sus responsabilidades y objetivos son diferentes.</p>
+                
+                <div class="grid-2">
+                    <div class="role-card admin-role">
+                        <h3>⚙️ Administrador de sistemas</h3>
+                        <p>Encargado de diseñar, configurar, mantener y operar la infraestructura tecnológica de una organización. Garantiza que los equipos, servidores, redes y servicios funcionen correctamente.</p>
+                        <strong>Funciones principales:</strong>
+                        <ul>
+                            <li>Configurar y mantener equipos informáticos.</li>
+                            <li>Administrar usuarios y permisos.</li>
+                            <li>Supervisar servidores y redes.</li>
+                            <li>Resolver problemas técnicos.</li>
+                            <li>Garantizar la continuidad de los servicios tecnológicos.</li>
+                        </ul>
+                    </div>
+
+                    <div class="role-card auditor-role">
+                        <h3>🔍 Auditor de sistemas</h3>
+                        <p>Profesional encargado de evaluar de manera independiente las políticas, controles, configuraciones y procedimientos tecnológicos de una organización.</p>
+                        <strong>Funciones principales:</strong>
+                        <ul>
+                            <li>Revisar las medidas de seguridad.</li>
+                            <li>Identificar vulnerabilidades.</li>
+                            <li>Evaluar los controles de acceso.</li>
+                            <li>Analizar registros y actividades del sistema.</li>
+                            <li>Verificar el cumplimiento de normas y procedimientos.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <strong>En resumen:</strong> El administrador se encarga de mantener los sistemas funcionando, mientras que el auditor comprueba que estos funcionen de manera segura y adecuada.
+                </div>
+            </div>
+        </section>
+
+        <!-- PESTAÑA 3: CONTROLES Y FRAUDE -->
+        <section id="sec-controles" class="tab-content">
+            <div class="card">
+                <h2>Controles de seguridad informática</h2>
+                <p>Medidas implementadas para prevenir riesgos, proteger la información y garantizar el funcionamiento adecuado de los sistemas tecnológicos.</p>
+                <div class="controls-list">
+                    <div class="control-item">
+                        <h4>📱 Autenticación multifactor (MFA)</h4>
+                        <p>Agrega una segunda verificación de identidad al iniciar sesión (códigos temporales, apps de autenticación o llaves físicas) para evitar accesos incluso si la contraseña es robada.</p>
+                    </div>
+                    <div class="control-item">
+                        <h4>💾 Copias de seguridad automatizadas</h4>
+                        <p>Permiten recuperar información ante pérdidas de datos, ransomware o fallas de hardware. Se recomienda usar diferentes soportes y mantener copias fuera de línea.</p>
+                    </div>
+                    <div class="control-item">
+                        <h4>🧱 Firewalls y segmentación de red</h4>
+                        <p>Los firewalls controlan el tráfico entrante y saliente. La segmentación divide la red en áreas para limitar la propagación de malware y accesos innecesarios.</p>
+                    </div>
+                    <div class="control-item">
+                        <h4>🔐 Cifrado de disco</h4>
+                        <p>Protege la información almacenada (ej. BitLocker en Windows, LUKS en Linux) evitando que terceros lean los datos si el disco es extraído o el equipo es robado.</p>
+                    </div>
+                    <div class="control-item">
+                        <h4>🔄 Gestión de parches y actualizaciones</h4>
+                        <p>Mantener actualizados sistemas operativos y programas para corregir vulnerabilidades conocidas y reducir posibilidades de ataque.</p>
+                    </div>
+                </div>
+            </div>
+            <img src="../img/3erPunto.jpg" alt="Controles de seguridad informática" class="img-medium">
+            <div class="card fraud-card">
+                <h2>🚨 Caso de fraude informático: Manipulación de registros de nómina</h2>
+                <p>Un operador o administrador de bases de datos utiliza sus privilegios para modificar silenciosamente las cuentas bancarias registradas en el sistema de nómina de una empresa, desviando los pagos de los trabajadores hacia cuentas personales o de terceros.</p>
+                
+                <h3>¿Cómo podría una auditoría prevenir este fraude?</h3>
+                <ul class="styled-list">
+                    <li><strong>Separación de funciones:</strong> Evitar que una misma persona tenga la capacidad de modificar los datos de pago y aprobar las transacciones sin supervisión.</li>
+                    <li><strong>Revisión de registros de auditoría:</strong> Supervisar las actividades realizadas en las bases de datos y generar alertas cuando se produzcan modificaciones sospechosas en información importante.</li>
+                    <li><strong>Conciliación independiente:</strong> Comparar periódicamente los registros de pagos autorizados con los movimientos financieros reales para detectar posibles diferencias o irregularidades.</li>
+                </ul>
+                <p>La implementación de estas medidas permite identificar actividades sospechosas, reducir las posibilidades de fraude y fortalecer la seguridad de la información financiera.</p>
+            </div>
+        </section>
+
+        <!-- PESTAÑA 4: POLÍTICAS Y RECOMENDACIONES -->
+        <section id="sec-politicas" class="tab-content">
+            <div class="card">
+                <h2>Política de contraseñas para una organización</h2>
+                <p>Establece las reglas que deben seguir los usuarios para proteger sus cuentas y evitar accesos no autorizados.</p>
+                <ul class="styled-list">
+                    <li><strong>Longitud mínima:</strong> Al menos 12 caracteres.</li>
+                    <li><strong>Complejidad:</strong> Incluir letras mayúsculas, minúsculas, números y símbolos especiales.</li>
+                    <li><strong>Caducidad:</strong> Las contraseñas críticas deben cambiarse cada 90 días.</li>
+                    <li><strong>Historial:</strong> Prohibir la reutilización de las últimas 5 contraseñas anteriores.</li>
+                    <li><strong>Bloqueo por intentos fallidos:</strong> Bloqueo automático tras 5 intentos consecutivos incorrectos.</li>
+                    <li><strong>Prohibición de compartir credenciales:</strong> No compartir contraseñas ni anotarlas en lugares visibles (escritorios, notas adhesivas).</li>
+                </ul>
+
+                <!-- Herramienta interactiva extra para enriquecer la pestaña -->
+                <div class="password-tester">
+                    <h4>🧪 Prueba si una contraseña cumple con esta política:</h4>
+                    <input type="text" id="passInput" placeholder="Escribe una contraseña de prueba aquí...">
+                    <ul id="passFeedback" class="feedback-list">
+                        <li id="req-len">❌ Mínimo 12 caracteres</li>
+                        <li id="req-upper">❌ Al menos una mayúscula</li>
+                        <li id="req-lower">❌ Al menos una minúscula</li>
+                        <li id="req-num">❌ Al menos un número</li>
+                        <li id="req-sym">❌ Al menos un símbolo especial (!@#$...)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Recomendaciones para mejorar la seguridad informática</h2>
+                <p>Se recomienda implementar una estrategia integral de <strong>Defensa en Profundidad</strong> (múltiples capas de protección), acompañada de un programa de concienciación:</p>
+                <ul class="styled-list">
+                    <li><strong>Capacitación del personal:</strong> Talleres, actividades educativas y simulaciones de phishing para reconocer amenazas y actuar correctamente.</li>
+                    <li><strong>Principio de privilegio mínimo:</strong> Proporcionar a cada usuario únicamente los permisos necesarios para sus actividades.</li>
+                    <li><strong>Monitoreo continuo:</strong> Herramientas centralizadas de supervisión (como SIEM y registros de eventos) para detectar comportamientos anormales.</li>
+                    <li><strong>Protección de la infraestructura:</strong> Mantener actualizados sistemas operativos, aplicaciones y dispositivos tecnológicos.</li>
+                    <li><strong>Prevención de incidentes:</strong> Establecer procedimientos de seguridad y mecanismos de recuperación ante ataques o fallas.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PESTAÑA 5: CAPACITACIÓN Y CONCLUSIÓN -->
+        <section id="sec-conclusion" class="tab-content">
+            <div class="card">
+                <h2>Importancia de la capacitación continua de los auditores</h2>
+                <p>La tecnología evoluciona constantemente y aparecen nuevas herramientas, amenazas y métodos de ataque. Por esta razón, los auditores de sistemas necesitan actualizar sus conocimientos y habilidades de manera permanente.</p>
+                <p><strong>Áreas clave de capacitación:</strong></p>
+                <div class="tags-container">
+                    <span class="tag">☁️ Computación en la nube</span>
+                    <span class="tag">🤖 Inteligencia artificial</span>
+                    <span class="tag">🧩 Arquitecturas de microservicios</span>
+                    <span class="tag">🛡️ Ciberseguridad</span>
+                    <span class="tag">⚔️ Nuevas técnicas de ciberataque</span>
+                    <span class="tag">📜 Normativas de privacidad y protección de datos</span>
+                </div>
+                <p style="margin-top: 15px;">La capacitación continua permite identificar amenazas modernas, evaluar correctamente los sistemas y proponer controles adecuados a cada organización.</p>
+            </div>
+
+            <div class="card conclusion-card">
+                <h2>Conclusión</h2>
+                <p>La auditoría de sistemas desempeña un papel fundamental en la protección de la información y los recursos tecnológicos de cualquier organización. A través de la evaluación de riesgos, la implementación de controles de seguridad y la supervisión constante, es posible prevenir incidentes, detectar vulnerabilidades y mejorar el funcionamiento de los sistemas informáticos.</p>
+                <p>La seguridad informática no depende únicamente de las herramientas tecnológicas utilizadas, sino también del comportamiento de las personas, la capacitación del personal y el cumplimiento de buenas prácticas.</p>
+                <div class="highlight-box">
+                    Implementar auditorías periódicas y mantener una cultura de seguridad permite construir entornos tecnológicos más confiables, eficientes y protegidos.
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Ruta actualizada saliendo de 'pages' hacia 'js' -->
+    <script src="../js/Auditoria.js"></script>
+</body>
+</html>

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auditoría de Seguridad de Datos y Software - Programas y Caso Práctico</title>
+    <link rel="stylesheet" href="../css/Final.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO SUPERIOR -->
+    <header class="top-banner">
+        <div class="top-banner-inner">
+            <div>
+                <span class="mod-badge">Módulo 5</span>
+                <h1>Auditoría de Seguridad de Datos y Software de Aplicación</h1>
+            </div>
+            <a href="../index.html" class="back-lobby-btn">← Volver al Lobby</a>
+        </div>
+
+        <!-- NAVEGACIÓN POR ETAPAS -->
+        <nav class="step-nav" aria-label="Etapas del módulo">
+            <button class="step-tab active" data-step="step-bases">1. Introducción, Objetivos y Concepto</button>
+            <button class="step-tab" data-step="step-alertas">2. Criterios y Señales de Alerta</button>
+            <button class="step-tab" data-step="step-programas">3. Programas, Técnicas y Controles</button>
+            <button class="step-tab" data-step="step-caso">4. Caso Práctico y Conclusión</button>
+        </nav>
+    </header>
+
+    <!-- LAYOUT: ÍNDICE IZQUIERDO + CONTENIDO PRINCIPAL DERECHO -->
+    <div class="page-grid">
+        <aside class="left-toc">
+            <div class="toc-box">
+                <h3>Contenido del bloque</h3>
+                <ul id="blockToc"></ul>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <!-- =========================================================
+                 BLOQUE 1: INTRODUCCIÓN, OBJETIVOS Y CONCEPTO
+                 ========================================================= -->
+            <section id="step-bases" class="step-section active">
+
+                <article id="sec-intro" class="card-block">
+                    <span class="sec-tag">Introducción</span>
+                    <h2>Importancia de los datos, riesgos y propósito del trabajo</h2>
+
+                    <!-- IMAGEN 1 DE 4 -->
+                    <div class="media-box">
+                        <img src="../img/Tf1.jpg" alt="Seguridad en sistemas informáticos y protección de datos" class="img-wide">
+                    </div>
+
+                    <p>En la actualidad, los sistemas informáticos desempeñan un papel fundamental en el funcionamiento de las organizaciones, debido a que permiten almacenar, procesar y administrar grandes cantidades de información. Los datos se han convertido en uno de los activos más valiosos para las empresas e instituciones, ya que sirven como base para la toma de decisiones, la planificación estratégica y el desarrollo de sus actividades operativas. Por esta razón, garantizar su seguridad y confiabilidad constituye una responsabilidad esencial para la administración.</p>
+                    <p>Sin embargo, el uso de tecnologías informáticas también implica la exposición a diferentes riesgos, como la pérdida de información, los accesos no autorizados, la alteración de registros, los errores de procesamiento y las vulnerabilidades en las aplicaciones. Estas situaciones pueden ocasionar consecuencias económicas, operativas y reputacionales, especialmente cuando no existen controles adecuados para prevenir, detectar y corregir incidentes.</p>
+                    <p>Ante este escenario, la auditoría de la seguridad de los datos y del software de aplicación representa un proceso indispensable para evaluar la efectividad de los mecanismos de protección implementados en una organización. Esta actividad permite examinar la integridad, confidencialidad y disponibilidad de la información, así como verificar que las aplicaciones informáticas funcionen de manera segura, eficiente y conforme a los requerimientos establecidos.</p>
+                    <p>El presente trabajo tiene como propósito analizar los principales aspectos relacionados con la auditoría de la seguridad de los datos y del software de aplicación, incluyendo sus objetivos, criterios de evaluación, señales de alerta, programas de trabajo, técnicas, herramientas y controles de seguridad. Asimismo, se presenta un caso práctico que permite comprender la importancia de aplicar procedimientos de auditoría para identificar riesgos y formular recomendaciones que contribuyan al fortalecimiento de la seguridad informática.</p>
+                </article>
+
+                <article id="sec-objetivos" class="card-block">
+                    <span class="sec-tag">Objetivos</span>
+                    <h2>Objetivo general y objetivos específicos</h2>
+
+                    <div class="goal-banner">
+                        <strong>Objetivo general:</strong>
+                        <p>Analizar la importancia de la auditoría de la seguridad de los datos y del software de aplicación como mecanismo de evaluación, prevención y control de los riesgos informáticos dentro de las organizaciones.</p>
+                    </div>
+
+                    <h3 class="sub-heading">Objetivos específicos</h3>
+                    <ul class="clean-list">
+                        <li>Identificar los objetivos y criterios utilizados en la auditoría de la seguridad de los datos y de las aplicaciones informáticas.</li>
+                        <li>Reconocer las principales señales de alerta que pueden indicar deficiencias en los controles de seguridad.</li>
+                        <li>Describir los programas de trabajo empleados para evaluar la protección de los datos y el funcionamiento del software.</li>
+                        <li>Examinar las técnicas y herramientas utilizadas por los auditores de sistemas para obtener evidencia confiable.</li>
+                        <li>Comprender la importancia de los controles preventivos, detectivos y correctivos en la protección de los activos de información.</li>
+                        <li>Proponer recomendaciones que permitan reducir los riesgos y mejorar la seguridad de los sistemas informáticos.</li>
+                    </ul>
+                </article>
+
+                <article id="sec-concepto" class="card-block">
+                    <span class="sec-tag">Sección 1</span>
+                    <h2>Concepto de auditoría de la seguridad de los datos y del software de aplicación</h2>
+                    <p>La auditoría de la seguridad de los datos y del software de aplicación es un proceso sistemático mediante el cual se examinan los controles, procedimientos y mecanismos de protección implementados en los sistemas informáticos de una organización. Su finalidad es determinar si la información se encuentra protegida adecuadamente y si las aplicaciones utilizadas para procesarla cumplen con los requisitos de seguridad, funcionalidad y confiabilidad.</p>
+                    <p>De acuerdo con Aguilar (s. f.), esta auditoría permite evaluar los controles relacionados con la integridad, confidencialidad y disponibilidad de los datos, además de verificar el funcionamiento seguro de las aplicaciones informáticas. Desde una perspectiva organizacional, este proceso contribuye a identificar debilidades, prevenir incidentes, mejorar los procedimientos internos y garantizar que los recursos tecnológicos sean utilizados de manera adecuada.</p>
+                </article>
+
+            </section>
+
+            <!-- =========================================================
+                 BLOQUE 2: OBJETIVOS, CRITERIOS Y SEÑALES DE ALERTA
+                 ========================================================= -->
+            <section id="step-alertas" class="step-section">
+
+                <article id="sec-obj-criterios" class="card-block">
+                    <span class="sec-tag">Sección 2</span>
+                    <h2>Objetivos y criterios de la auditoría en las áreas de datos y software de aplicación</h2>
+
+                    <div class="two-col-grid">
+                        <div class="info-tile">
+                            <h3>2.1. Objetivos de la auditoría de datos</h3>
+                            <p>La auditoría de datos tiene como propósito garantizar que la información almacenada y procesada por una organización sea precisa, completa, confiable y segura. Entre sus principales objetivos se encuentran:</p>
+                            <ul class="clean-list">
+                                <li><strong>Garantizar la integridad de los datos:</strong> Verificar que la información no sea modificada, eliminada o alterada de manera indebida.</li>
+                                <li><strong>Proteger la confidencialidad:</strong> Asegurar que únicamente las personas autorizadas puedan acceder a la información sensible.</li>
+                                <li><strong>Garantizar la disponibilidad:</strong> Comprobar que los datos puedan ser consultados y utilizados cuando la organización los necesite.</li>
+                                <li><strong>Evaluar los mecanismos de respaldo y recuperación:</strong> Verificar que existan copias de seguridad y procedimientos adecuados para recuperar la información ante incidentes.</li>
+                                <li><strong>Comprobar el cumplimiento de políticas y normativas:</strong> Determinar si la organización cumple con las disposiciones internas y externas relacionadas con la protección de la información.</li>
+                            </ul>
+                            <div class="example-note">
+                                <strong>Ejemplo:</strong> En una universidad, el auditor puede revisar una base de datos académica para comprobar que las calificaciones, matrículas y expedientes de los estudiantes se encuentren correctamente registrados y protegidos.
+                            </div>
+                        </div>
+
+                        <div class="info-tile">
+                            <h3>2.2. Objetivos de la auditoría del software de aplicación</h3>
+                            <p>La auditoría del software de aplicación busca determinar si los programas utilizados por una organización funcionan correctamente y cuentan con los controles necesarios para prevenir errores y vulnerabilidades. Sus principales objetivos son:</p>
+                            <ul class="clean-list">
+                                <li>Verificar que las aplicaciones cumplan con los requisitos establecidos.</li>
+                                <li>Identificar errores de programación y vulnerabilidades de seguridad.</li>
+                                <li>Evaluar los mecanismos de autenticación y control de acceso.</li>
+                                <li>Comprobar la confiabilidad de los procesos automatizados.</li>
+                                <li>Revisar el cumplimiento de estándares y buenas prácticas de desarrollo.</li>
+                                <li>Evaluar las actualizaciones y el mantenimiento del software.</li>
+                            </ul>
+                            <div class="example-note">
+                                La seguridad de las aplicaciones debe considerarse durante todo su ciclo de vida, desde el diseño y desarrollo hasta su implementación, operación y mantenimiento. El estándar OWASP Application Security Verification Standard proporciona requisitos que pueden utilizarse para verificar la seguridad de aplicaciones web y servicios web (OWASP Foundation, 2025).
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="sub-heading">2.3. Criterios de evaluación</h3>
+                    <p>Para realizar una auditoría adecuada, el auditor debe establecer criterios que permitan determinar si los controles existentes son suficientes:</p>
+                    <div class="two-col-grid">
+                        <div class="sub-panel">
+                            <h4>En el área de datos se evalúan aspectos como:</h4>
+                            <ul class="clean-list">
+                                <li>Exactitud y consistencia de la información.</li>
+                                <li>Integridad de los registros.</li>
+                                <li>Existencia y frecuencia de respaldos.</li>
+                                <li>Procedimientos de recuperación.</li>
+                                <li>Restricciones de acceso.</li>
+                                <li>Clasificación y protección de información confidencial.</li>
+                            </ul>
+                        </div>
+                        <div class="sub-panel">
+                            <h4>En el área de software se revisan:</h4>
+                            <ul class="clean-list">
+                                <li>Seguridad de los mecanismos de autenticación.</li>
+                                <li>Validación de datos de entrada.</li>
+                                <li>Gestión de errores.</li>
+                                <li>Registro de actividades.</li>
+                                <li>Actualizaciones y parches de seguridad.</li>
+                                <li>Control de cambios y mantenimiento.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p style="margin-top: 0.85rem;">Estos criterios permiten identificar desviaciones y establecer recomendaciones orientadas a mejorar la seguridad informática.</p>
+                </article>
+
+                <article id="sec-alertas" class="card-block">
+                    <span class="sec-tag">Sección 3</span>
+                    <h2>Señales de alerta en las áreas de datos y software de aplicación</h2>
+
+                    <!-- IMAGEN 2 DE 4 -->
+                    <div class="media-box">
+                        <img src="../img/Tf2.webp" alt="Señales de alerta en bases de datos y aplicaciones" class="img-medium">
+                    </div>
+
+                    <p>Las señales de alerta son situaciones que pueden indicar la existencia de debilidades en los controles de seguridad. Su identificación permite al auditor determinar qué áreas requieren una revisión más profunda.</p>
+
+                    <div class="two-col-grid">
+                        <div class="sub-panel">
+                            <h3>3.1. Señales de alerta en los datos</h3>
+                            <ul class="clean-list">
+                                <li><strong>Ausencia de copias de seguridad:</strong> La falta de respaldos actualizados puede ocasionar la pérdida permanente de información ante fallas técnicas, errores humanos o ataques informáticos.</li>
+                                <li><strong>Datos duplicados:</strong> La existencia de registros repetidos puede generar inconsistencias, errores en los informes y dificultades para mantener información confiable.</li>
+                                <li><strong>Acceso excesivo a las bases de datos:</strong> Cuando los usuarios poseen permisos superiores a los necesarios, aumenta el riesgo de modificaciones no autorizadas y exposición de información sensible.</li>
+                                <li><strong>Falta de clasificación de datos:</strong> Si la organización no identifica adecuadamente qué información es pública, interna o confidencial, puede producirse una exposición inadecuada de datos.</li>
+                                <li><strong>Registros incompletos:</strong> La ausencia de información esencial afecta la calidad de los reportes y puede conducir a decisiones incorrectas.</li>
+                            </ul>
+                        </div>
+
+                        <div class="sub-panel">
+                            <h3>3.2. Señales de alerta en el software de aplicación</h3>
+                            <ul class="clean-list">
+                                <li><strong>Contraseñas débiles o compartidas:</strong> Facilitan el acceso no autorizado y dificultan la identificación del responsable de una actividad.</li>
+                                <li><strong>Ausencia de registros de auditoría:</strong> Impide rastrear las acciones realizadas por los usuarios y dificulta la investigación de incidentes.</li>
+                                <li><strong>Aplicaciones desactualizadas:</strong> El uso de software que no recibe actualizaciones puede mantener vulnerabilidades conocidas y aumentar el riesgo de ataques.</li>
+                                <li><strong>Errores frecuentes del sistema:</strong> Los fallos constantes pueden afectar la continuidad operativa y disminuir la productividad de los usuarios.</li>
+                                <li><strong>Falta de pruebas de software:</strong> La ausencia de pruebas funcionales y de seguridad puede permitir que errores importantes lleguen al ambiente de producción.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- =========================================================
+                 BLOQUE 3: PROGRAMAS, TÉCNICAS Y CONTROLES
+                 ========================================================= -->
+            <section id="step-programas" class="step-section">
+
+                <article id="sec-programas" class="card-block">
+                    <span class="sec-tag">Sección 4</span>
+                    <h2>Programas de trabajo de auditoría relacionados con la seguridad de los datos y del software</h2>
+                    <p>Un programa de auditoría es un documento que establece las actividades, procedimientos y verificaciones que debe realizar el auditor para evaluar los controles de un sistema.</p>
+
+                    <h3 class="sub-heading">4.1. Programa de auditoría de datos</h3>
+                    <ol class="ordered-steps">
+                        <li><strong>Primera etapa — Planificación:</strong> En esta etapa se define el alcance de la auditoría, se identifican las bases de datos críticas y se determinan los riesgos asociados al manejo de la información.</li>
+                        <li><strong>Segunda etapa — Revisión de controles:</strong> Se examinan los permisos de acceso, la gestión de usuarios, las políticas de respaldo y los mecanismos de cifrado.</li>
+                        <li><strong>Tercera etapa — Validación de la información:</strong> Se comprueba que los datos sean exactos, completos y consistentes. También se pueden seleccionar muestras de registros para verificar su confiabilidad.</li>
+                        <li><strong>Cuarta etapa — Evaluación de recuperación:</strong> Se revisan los procedimientos de respaldo, los tiempos de recuperación y la evidencia de pruebas realizadas para comprobar que la información pueda restaurarse.</li>
+                        <li><strong>Quinta etapa — Elaboración del informe:</strong> Se documentan los hallazgos, los riesgos identificados y las recomendaciones correspondientes.</li>
+                    </ol>
+
+                    <h3 class="sub-heading">4.2. Programa de auditoría del software de aplicación</h3>
+                    <p>La auditoría del software puede desarrollarse mediante los siguientes procedimientos:</p>
+                    <ul class="clean-list">
+                        <li><strong>Revisión de documentación:</strong> Analizar manuales técnicos, manuales de usuario, diagramas de procesos y documentación del sistema.</li>
+                        <li><strong>Evaluación de controles de acceso:</strong> Verificar las credenciales, roles y permisos asignados a los usuarios.</li>
+                        <li><strong>Revisión de entradas y salidas:</strong> Comprobar que los datos ingresados sean validados y que los reportes generados sean exactos.</li>
+                        <li><strong>Evaluación del mantenimiento:</strong> Revisar las actualizaciones, los parches de seguridad y los procedimientos de gestión de cambios.</li>
+                        <li><strong>Pruebas funcionales:</strong> Verificar que las funciones de la aplicación operen correctamente y respondan a los requerimientos establecidos.</li>
+                    </ul>
+                    <p style="margin-top: 0.75rem;">La aplicación de estos procedimientos permite obtener una visión integral de la seguridad y confiabilidad del software.</p>
+                </article>
+
+                <article id="sec-tecnicas" class="card-block">
+                    <span class="sec-tag">Sección 5</span>
+                    <h2>Técnicas y herramientas de auditoría</h2>
+
+                    <!-- IMAGEN 3 DE 4 -->
+                    <div class="media-box">
+                        <img src="../img/Tf3.jpg" alt="Técnicas y herramientas de auditoría de sistemas" class="img-custom" style="width: 100%; height: 270px;">
+                    </div>
+
+                    <p>La auditoría de sistemas requiere utilizar técnicas y herramientas que permitan recopilar evidencia suficiente y confiable para sustentar las conclusiones del auditor.</p>
+
+                    <div class="two-col-grid">
+                        <div class="sub-panel">
+                            <h3>5.1. Técnicas de auditoría</h3>
+                            <ul class="clean-list">
+                                <li><strong>Revisión documental:</strong> Consiste en examinar políticas de seguridad, manuales técnicos, procedimientos operativos y documentación relacionada con los sistemas informáticos.</li>
+                                <li><strong>Entrevistas:</strong> Permiten obtener información de los administradores de sistemas, responsables de bases de datos y usuarios de las aplicaciones.</li>
+                                <li><strong>Observación directa:</strong> Consiste en examinar cómo se ejecutan los procesos informáticos y verificar si los procedimientos establecidos se cumplen correctamente.</li>
+                                <li><strong>Muestreo:</strong> Permite seleccionar una parte representativa de los registros para evaluar su exactitud, integridad y cumplimiento de los controles.</li>
+                                <li><strong>Pruebas de cumplimiento:</strong> Se utilizan para determinar si los controles establecidos están funcionando de manera adecuada. Por ejemplo, comprobar si el sistema restringe el acceso a usuarios no autorizados.</li>
+                            </ul>
+                        </div>
+
+                        <div class="sub-panel">
+                            <h3>5.2. Herramientas utilizadas</h3>
+                            <ul class="clean-list">
+                                <li><strong>Listas de verificación:</strong> Permiten comprobar de manera ordenada la existencia de controles específicos, como respaldos diarios, acceso restringido, registro de usuarios y cifrado de información.</li>
+                                <li><strong>Software de monitoreo:</strong> Facilita la supervisión de las actividades del sistema y la detección de comportamientos anormales.</li>
+                                <li><strong>Herramientas de gestión de bases de datos:</strong> Permiten revisar la integridad de los registros, los permisos de acceso y las consultas realizadas.</li>
+                                <li><strong>Sistemas de registro o logs:</strong> Registran actividades realizadas por los usuarios y permiten rastrear eventos importantes para la investigación de incidentes.</li>
+                            </ul>
+                            <p style="margin-top: 0.75rem;">La selección de herramientas debe realizarse de acuerdo con el alcance de la auditoría, las características del sistema y los riesgos identificados.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="sec-controles" class="card-block">
+                    <span class="sec-tag">Sección 6</span>
+                    <h2>Principales controles de seguridad</h2>
+                    <p>Los controles de seguridad son medidas implementadas para reducir la probabilidad de que ocurran incidentes y limitar sus consecuencias. El Instituto Nacional de Estándares y Tecnología (NIST) establece un catálogo de controles de seguridad y privacidad que puede utilizarse como referencia para proteger los sistemas de información y gestionar los riesgos organizacionales (Ross &amp; Pillitteri, 2020).</p>
+
+                    <div class="three-col-grid">
+                        <div class="ctrl-box">
+                            <h3>6.1. Controles preventivos</h3>
+                            <p class="ctrl-sub">Buscan evitar que ocurran incidentes de seguridad:</p>
+                            <ul class="clean-list">
+                                <li>Cifrado de información.</li>
+                                <li>Políticas de acceso.</li>
+                                <li>Autenticación multifactor.</li>
+                                <li>Capacitación del personal.</li>
+                                <li>Restricción de privilegios.</li>
+                                <li>Validación de datos de entrada.</li>
+                            </ul>
+                            <p class="ctrl-purpose"><strong>Propósito:</strong> Reducen la posibilidad de accesos no autorizados, errores y exposición de información.</p>
+                        </div>
+
+                        <div class="ctrl-box">
+                            <h3>6.2. Controles detectivos</h3>
+                            <p class="ctrl-sub">Permiten identificar incidentes o actividades sospechosas:</p>
+                            <ul class="clean-list">
+                                <li>Monitoreo de actividades.</li>
+                                <li>Registros de auditoría.</li>
+                                <li>Alertas automáticas.</li>
+                                <li>Revisión de eventos de seguridad.</li>
+                                <li>Detección de accesos inusuales.</li>
+                            </ul>
+                            <p class="ctrl-purpose"><strong>Propósito:</strong> Facilitar la identificación temprana de problemas y permitir una respuesta oportuna.</p>
+                        </div>
+
+                        <div class="ctrl-box">
+                            <h3>6.3. Controles correctivos</h3>
+                            <p class="ctrl-sub">Se aplican después de detectar una falla o incidente:</p>
+                            <ul class="clean-list">
+                                <li>Restauración de respaldos.</li>
+                                <li>Recuperación ante desastres.</li>
+                                <li>Corrección de errores.</li>
+                                <li>Aplicación de actualizaciones.</li>
+                                <li>Implementación de medidas para evitar la repetición del incidente.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <p style="margin-top: 1rem;">La combinación de estos tres tipos de controles contribuye a fortalecer la seguridad y la continuidad operativa de los sistemas.</p>
+                </article>
+
+            </section>
+
+            <!-- =========================================================
+                 BLOQUE 4: CASO PRÁCTICO Y CONCLUSIÓN
+                 ========================================================= -->
+            <section id="step-caso" class="step-section">
+
+                <article id="sec-caso" class="card-block">
+                    <span class="sec-tag">Sección 7</span>
+                    <h2>Caso práctico: auditoría de una plataforma académica universitaria</h2>
+
+                    <!-- IMAGEN 4 DE 4 -->
+                    <div class="media-box">
+                        <img src="../img/Tf4.jpg" alt="Auditoría de plataforma académica universitaria" class="img-wide">
+                    </div>
+
+                    <h3>7.1. Descripción del caso</h3>
+                    <p>Una universidad utiliza una plataforma informática para administrar matrículas, calificaciones y expedientes estudiantiles. Debido a la importancia de la información almacenada, se realiza una auditoría para evaluar los controles de seguridad de la base de datos y del software de aplicación.</p>
+                    <p>Durante la revisión, el auditor identifica las siguientes situaciones:</p>
+                    <ul class="clean-list">
+                        <li>No existen copias de seguridad recientes.</li>
+                        <li>Todos los usuarios utilizan la misma contraseña inicial.</li>
+                        <li>No se registran los accesos realizados.</li>
+                        <li>Algunos estudiantes pueden visualizar información de otros usuarios.</li>
+                        <li>La aplicación no ha sido actualizada durante más de dos años.</li>
+                    </ul>
+
+                    <h3 class="sub-heading">7.2. Hallazgos de auditoría</h3>
+                    <ul class="clean-list">
+                        <li><strong>Deficiencia en los controles de acceso:</strong> La posibilidad de que los estudiantes visualicen información de otros usuarios demuestra que los permisos no están configurados correctamente.</li>
+                        <li><strong>Riesgo de pérdida de información:</strong> La ausencia de respaldos recientes puede impedir la recuperación de los expedientes académicos ante una falla.</li>
+                        <li><strong>Falta de trazabilidad:</strong> La inexistencia de registros de acceso dificulta identificar quién realizó determinadas acciones dentro del sistema.</li>
+                        <li><strong>Vulnerabilidades de seguridad:</strong> La falta de actualizaciones puede exponer la aplicación a amenazas que podrían haber sido corregidas mediante parches.</li>
+                    </ul>
+
+                    <h3 class="sub-heading">7.3. Recomendaciones</h3>
+                    <p>Para corregir las deficiencias identificadas, se recomienda:</p>
+                    <ol class="ordered-steps">
+                        <li>Implementar respaldos automáticos y verificar periódicamente su recuperación.</li>
+                        <li>Establecer contraseñas individuales y políticas de autenticación seguras.</li>
+                        <li>Incorporar registros de auditoría para monitorear las actividades de los usuarios.</li>
+                        <li>Actualizar periódicamente la aplicación y aplicar los parches de seguridad.</li>
+                        <li>Configurar perfiles de usuario con privilegios limitados.</li>
+                        <li>Realizar pruebas de seguridad y revisiones periódicas de los permisos.</li>
+                    </ol>
+                    <p style="margin-top: 0.75rem;">La aplicación de estas recomendaciones permitiría reducir los riesgos de pérdida, exposición y modificación no autorizada de la información académica.</p>
+                </article>
+
+                <article id="sec-conclusion" class="card-block conclusion-dark">
+                    <span class="sec-tag light-tag">Conclusión</span>
+                    <h2>Síntesis y proyección estratégica</h2>
+                    <p>La auditoría de la seguridad de los datos y del software de aplicación constituye una actividad fundamental para garantizar la protección de los activos informáticos de una organización. A través de este proceso, es posible evaluar la eficacia de los controles implementados, identificar vulnerabilidades y determinar si los sistemas cumplen con los requisitos de seguridad, funcionalidad y confiabilidad.</p>
+                    <p>El desarrollo de este trabajo permitió comprender que la seguridad informática no depende únicamente de la tecnología utilizada, sino también de la existencia de políticas adecuadas, procedimientos documentados y personal capacitado. La falta de respaldos, los permisos excesivos, las contraseñas débiles y las aplicaciones desactualizadas representan riesgos que pueden comprometer la continuidad de las operaciones y la confiabilidad de la información.</p>
+                    <p>Asimismo, se evidenció la importancia de aplicar programas de auditoría estructurados, utilizar técnicas apropiadas para recopilar evidencia y establecer controles preventivos, detectivos y correctivos. Estas medidas permiten reducir la probabilidad de incidentes y mejorar la capacidad de respuesta ante situaciones que afecten los sistemas informáticos.</p>
+                    <p>En conclusión, la auditoría de sistemas debe considerarse un proceso continuo y estratégico dentro de las organizaciones, ya que contribuye a fortalecer la seguridad, mejorar la calidad de la información y promover una administración responsable de los recursos tecnológicos. Su adecuada implementación permite generar confianza en los sistemas informáticos y apoyar el cumplimiento de los objetivos institucionales.</p>
+                </article>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="../js/Final.js"></script>
+</body>
+</html>

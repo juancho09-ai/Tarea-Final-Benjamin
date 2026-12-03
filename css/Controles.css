@@ -1,0 +1,554 @@
+:root {
+    --primary: #0f172a;
+    --secondary: #1e293b;
+    --accent: #0284c7;
+    --accent-hover: #0369a1;
+    --bg-body: #f1f5f9;
+    --bg-card: #ffffff;
+    --text-main: #334155;
+    --text-dark: #0f172a;
+    --border-color: #e2e8f0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* DISPOSICIÓN DE PANEL LATERAL (DIFERENTE AL ANTERIOR) */
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar oscuro elegante */
+.sidebar {
+    width: 310px;
+    background: linear-gradient(180deg, var(--primary) 0%, var(--secondary) 100%);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    padding: 1.75rem 1.25rem;
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.08);
+    flex-shrink: 0;
+}
+
+.back-link {
+    display: inline-block;
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: white;
+}
+
+.sidebar-header h2 {
+    font-size: 1.45rem;
+    line-height: 1.25;
+    margin-bottom: 0.5rem;
+}
+
+.badge-topic {
+    display: inline-block;
+    background: rgba(2, 132, 199, 0.25);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    padding: 0.2rem 0.65rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Botones laterales de navegación */
+.side-nav {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    flex-grow: 1;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: white;
+    padding: 0.9rem 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.25s ease;
+}
+
+.nav-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(4px);
+}
+
+.nav-item.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35);
+}
+
+.nav-num {
+    font-size: 1.1rem;
+    font-weight: 800;
+    background: rgba(15, 23, 42, 0.35);
+    padding: 0.35rem 0.6rem;
+    border-radius: 6px;
+}
+
+.nav-text strong {
+    display: block;
+    font-size: 0.95rem;
+}
+
+.nav-text small {
+    display: block;
+    color: #cbd5e1;
+    font-size: 0.78rem;
+}
+
+.sidebar-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 1rem;
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-align: center;
+}
+
+/* ÁREA PRINCIPAL */
+.main-panel {
+    flex-grow: 1;
+    padding: 2.5rem 3rem;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.content-block {
+    display: none;
+    animation: slideUp 0.35s ease;
+}
+
+.content-block.active {
+    display: block;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.block-header {
+    margin-bottom: 2rem;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 1rem;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.block-header h1 {
+    color: var(--text-dark);
+    font-size: 2rem;
+    margin: 0.25rem 0;
+}
+
+/* Cajas y Banners */
+.split-banner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.75rem;
+}
+
+.banner-box, .section-box {
+    background: var(--bg-card);
+    padding: 1.75rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    margin-bottom: 1.75rem;
+}
+
+.banner-box {
+    margin-bottom: 0;
+}
+
+.accent-border {
+    border-top: 4px solid var(--accent);
+}
+
+.section-box h2, .banner-box h3 {
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.subtitle-text {
+    color: #64748b;
+    margin-bottom: 1.25rem;
+}
+
+.check-list {
+    margin: 0.75rem 0 0 1.25rem;
+}
+
+.check-list li {
+    margin-bottom: 0.45rem;
+}
+
+/* Línea de tiempo de 3 tipos de controles */
+.timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.25rem;
+}
+
+.time-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 1.35rem;
+}
+
+.time-card.prev { border-top: 4px solid var(--accent); }
+.time-card.det  { border-top: 4px solid #0ea5e9; }
+.time-card.corr { border-top: 4px solid var(--primary); }
+
+.pill {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: #e0f2fe;
+    color: var(--accent-hover);
+    padding: 0.2rem 0.6rem;
+    border-radius: 20px;
+    margin-bottom: 0.6rem;
+}
+
+.time-card h4 {
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.time-card ul {
+    margin: 0.75rem 0 0 1.2rem;
+    font-size: 0.92rem;
+}
+
+/* 3 Columnas Físico/Lógico/Admin */
+.three-columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 1.75rem;
+}
+
+.pillar-card, .human-card {
+    background: var(--bg-card);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.pillar-card h3, .human-card h4 {
+    color: var(--accent-hover);
+    margin-bottom: 0.5rem;
+}
+
+.pillar-card .desc {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 1rem;
+}
+
+.def-list dt {
+    font-weight: 700;
+    color: var(--text-dark);
+    font-size: 0.92rem;
+    margin-top: 0.6rem;
+}
+
+.def-list dd {
+    font-size: 0.88rem;
+    color: var(--text-main);
+    margin-left: 0;
+}
+
+/* Ciclo de vida (Grid 2x2) */
+.lifecycle-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 1.25rem;
+}
+
+.life-item {
+    background: #f8fafc;
+    padding: 1.25rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--accent);
+}
+
+.life-item h4 {
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.life-item p {
+    font-size: 0.93rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Chips de riesgos */
+.risk-chips {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.chip-box {
+    background: #f8fafc;
+    border: 1px solid var(--border-color);
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.chip-box strong {
+    display: block;
+    color: var(--text-dark);
+    margin-bottom: 0.3rem;
+}
+
+.chip-box span {
+    font-size: 0.88rem;
+}
+
+/* Laboratorio 3 columnas */
+.lab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.25rem;
+}
+
+.lab-col {
+    background: #f8fafc;
+    padding: 1.25rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.lab-col.warning-col {
+    background: #f0f9ff;
+    border-color: #bae6fd;
+}
+
+.lab-col ul {
+    margin: 0.75rem 0 0 1.2rem;
+    font-size: 0.92rem;
+}
+
+/* Tabla Interactiva de Clasificación */
+.table-header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: #f1f5f9;
+    border: 1px solid var(--border-color);
+    padding: 0.45rem 0.9rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    color: var(--text-main);
+    transition: all 0.2s;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent);
+}
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.styled-table th, .styled-table td {
+    padding: 0.85rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.styled-table th {
+    background: var(--primary);
+    color: white;
+}
+
+.status-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.prev-badge { background: #e0f2fe; color: #0369a1; }
+.det-badge  { background: #e2e8f0; color: #1e293b; }
+.corr-badge { background: #dbeafe; color: #1d4ed8; }
+
+/* Sub-pestañas de Entornos */
+.env-tabs {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.env-btn {
+    background: #f8fafc;
+    border: 1px solid var(--border-color);
+    padding: 0.65rem 1.1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--text-dark);
+}
+
+.env-btn.active {
+    background: var(--secondary);
+    color: white;
+    border-color: var(--secondary);
+}
+
+.env-panel {
+    display: none;
+    background: #f8fafc;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.env-panel.active {
+    display: block;
+}
+
+.env-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+/* Ransomware & Casos */
+.alert-accent {
+    border-left: 5px solid var(--accent);
+}
+
+.auditor-role-banner {
+    margin-top: 1.5rem;
+    background: #f0f9ff;
+    padding: 1.2rem;
+    border-radius: 8px;
+    border: 1px solid #bae6fd;
+    color: var(--text-dark);
+}
+
+.cases-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+}
+
+.case-card {
+    background: #f8fafc;
+    padding: 1.35rem;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+}
+
+.year-tag {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.15rem 0.55rem;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+}
+
+.case-card h4 {
+    color: var(--text-dark);
+    margin-bottom: 0.4rem;
+}
+
+.conclusion-banner {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    padding: 2rem;
+    border-radius: 12px;
+}
+
+.conclusion-banner h2 {
+    margin-bottom: 0.75rem;
+    color: #38bdf8;
+}
+
+.conclusion-banner p {
+    margin-bottom: 0.75rem;
+    color: #e2e8f0;
+}
+
+/* Responsivo para móviles y tablets */
+@media (max-width: 900px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: static;
+    }
+    .main-panel {
+        padding: 1.5rem;
+    }
+    .split-banner {
+        grid-template-columns: 1fr;
+    }
+}

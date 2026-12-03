@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controles en la Auditoría de Sistemas</title>
+    <link rel="stylesheet" href="../css/Controles.css">
+</head>
+<body>
+
+    <div class="dashboard-layout">
+        <!-- BARRA LATERAL (SIDEBAR) -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="../index.html" class="back-link">← Volver al Lobby</a>
+                <h2>Controles en Auditoría</h2>
+                <span class="badge-topic">Módulo 2</span>
+            </div>
+
+            <nav class="side-nav" aria-label="Bloques temáticos">
+                <button class="nav-item active" data-block="bloque-fundamentos">
+                    <span class="nav-num">01</span>
+                    <div class="nav-text">
+                        <strong>Fundamentos de los controles</strong>
+                        <small>Tipos, físicos, lógicos y ciclo de vida</small>
+                    </div>
+                </button>
+
+                <button class="nav-item" data-block="bloque-aplicacion">
+                    <span class="nav-num">02</span>
+                    <div class="nav-text">
+                        <strong>Aplicación y gestión de riesgos</strong>
+                        <small>Microcomputadores, labs y entornos</small>
+                    </div>
+                </button>
+
+                <button class="nav-item" data-block="bloque-casos">
+                    <span class="nav-num">03</span>
+                    <div class="nav-text">
+                        <strong>Casos de seguridad informática</strong>
+                        <small>Ransomware, factor humano y brechas</small>
+                    </div>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Auditoría de Sistemas &bull; 2026</p>
+            </div>
+        </aside>
+
+        <!-- ÁREA DE CONTENIDO PRINCIPAL -->
+        <main class="main-panel">
+
+            <!-- =========================================================
+                 BLOQUE 1: FUNDAMENTOS DE LOS CONTROLES
+                 ========================================================= -->
+            <section id="bloque-fundamentos" class="content-block active">
+                <header class="block-header">
+                    <span class="eyebrow">Bloque 01</span>
+                    <h1>Fundamentos de los Controles</h1>
+                    <p>Mecanismos técnicos, físicos y administrativos para proteger los activos de información.</p>
+                </header>
+
+                <!-- Introducción y Definición -->
+                <div class="split-banner">
+                    <div class="banner-box">
+                        <h3>Introducción</h3>
+                        <p>Los controles en la Auditoría de Sistemas son fundamentales para garantizar la seguridad, confiabilidad y correcto funcionamiento de los recursos tecnológicos de una organización. Protegen equipos, programas, redes y bases de datos frente a amenazas, errores humanos, accesos no autorizados y fallas operativas.</p>
+                        <p>Mantienen la <strong>confidencialidad, integridad y disponibilidad</strong> de la información, asegurando el cumplimiento de políticas mediante mecanismos que previenen incidentes, detectan problemas y corrigen fallas.</p>
+                    </div>
+                    <div class="banner-box accent-border">
+                        <h3>1. ¿Qué son los controles?</h3>
+                        <p>Son un conjunto de políticas, procedimientos, mecanismos técnicos y medidas de seguridad implementados para reducir riesgos tecnológicos y proteger activos de información.</p>
+                        <ul class="check-list">
+                            <li>Proteger la información contra accesos no autorizados.</li>
+                            <li>Evitar pérdidas, modificaciones o alteraciones de datos.</li>
+                            <li>Garantizar la continuidad de los servicios tecnológicos.</li>
+                            <li>Identificar vulnerabilidades y posibles amenazas.</li>
+                            <li>Promover el cumplimiento de las normas de seguridad.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 2. Tipos de controles (Línea de tiempo horizontal) -->
+                <div class="section-box">
+                    <h2>2. Tipos de controles según el momento de acción</h2>
+                    <div class="timeline-grid">
+                        <div class="time-card prev">
+                            <span class="pill">Antes del incidente</span>
+                            <h4>Controles Preventivos</h4>
+                            <p>Evitan errores, ataques informáticos o accesos no autorizados antes de que ocurran.</p>
+                            <ul>
+                                <li>Uso de contraseñas seguras.</li>
+                                <li>Configuración de firewalls.</li>
+                                <li>Restricción de permisos de usuario.</li>
+                                <li>Validación de datos ingresados.</li>
+                            </ul>
+                        </div>
+
+                        <div class="time-card det">
+                            <span class="pill">Durante / Ocurrido</span>
+                            <h4>Controles Detectivos</h4>
+                            <p>Identifican problemas o actividades sospechosas para alertar oportunamente.</p>
+                            <ul>
+                                <li>Registros de actividad o logs.</li>
+                                <li>Cámaras de vigilancia.</li>
+                                <li>Sistemas de detección de intrusos.</li>
+                                <li>Monitoreo del tráfico de red.</li>
+                            </ul>
+                        </div>
+
+                        <div class="time-card corr">
+                            <span class="pill">Después del problema</span>
+                            <h4>Controles Correctivos</h4>
+                            <p>Solucionan fallas, recuperan información y restablecen la operación normal.</p>
+                            <ul>
+                                <li>Restauración de copias de seguridad.</li>
+                                <li>Instalación de parches de seguridad.</li>
+                                <li>Recuperación de información perdida.</li>
+                                <li>Planes de recuperación ante desastres.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3, 4 y 5: Pilares Físicos, Lógicos y Administrativos -->
+                <div class="three-columns">
+                    <div class="pillar-card">
+                        <h3>3. Controles Físicos</h3>
+                        <p class="desc">Protegen equipos e instalaciones frente a daños, robos o intrusiones.</p>
+                        <dl class="def-list">
+                            <dt>Cerraduras y tarjetas de acceso</dt>
+                            <dd>Restringen la entrada a salas de servidores y áreas críticas.</dd>
+                            <dt>Cámaras de videovigilancia</dt>
+                            <dd>Supervisan instalaciones y registran actividades sospechosas.</dd>
+                            <dt>Sistemas contra incendios</dt>
+                            <dd>Detectan y controlan fuego que afecte los equipos.</dd>
+                            <dt>UPS y generadores eléctricos</dt>
+                            <dd>Respaldo energético ante cortes de suministro.</dd>
+                            <dt>Rejas y controles de ingreso</dt>
+                            <dd>Limitan el acceso físico de personal no autorizado.</dd>
+                        </dl>
+                    </div>
+
+                    <div class="pillar-card">
+                        <h3>4. Controles Lógicos</h3>
+                        <p class="desc">Mecanismos tecnológicos que resguardan sistemas, redes y datos.</p>
+                        <dl class="def-list">
+                            <dt>Autenticación y control de acceso</dt>
+                            <dd>Contraseñas, MFA y permisos para verificar identidad.</dd>
+                            <dt>Cifrado de información</dt>
+                            <dd>Protección de datos mediante AES y TLS/HTTPS.</dd>
+                            <dt>Firewalls</dt>
+                            <dd>Filtran tráfico de red y bloquean conexiones peligrosas.</dd>
+                            <dt>Gestión de privilegios</dt>
+                            <dd>Define qué acciones puede ejecutar cada usuario.</dd>
+                            <dt>Antivirus y EDR</dt>
+                            <dd>Detectan, bloquean y responden ante amenazas.</dd>
+                        </dl>
+                    </div>
+
+                    <div class="pillar-card">
+                        <h3>5. Controles Administrativos</h3>
+                        <p class="desc">Normas, políticas y responsabilidades del personal al usar recursos.</p>
+                        <ul class="check-list">
+                            <li>Definir políticas y normas de seguridad.</li>
+                            <li>Establecer responsabilidades por usuario.</li>
+                            <li>Promover la capacitación del personal.</li>
+                            <li>Evitar conflictos con separación de funciones.</li>
+                            <li>Garantizar cumplimiento de procedimientos.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 6, 7, 8 y 9: Controles Operativos y del Ciclo de Vida -->
+                <div class="section-box">
+                    <h2>Controles en el Ciclo de Vida y Operación</h2>
+                    <div class="lifecycle-grid">
+                        <div class="life-item">
+                            <h4>6. Controles de Preinstalación</h4>
+                            <p>Verificaciones y pruebas previas a instalar un programa, equipo o actualización. Comprueban requisitos técnicos, seguridad y compatibilidad para prevenir errores y vulnerabilidades durante la integración.</p>
+                        </div>
+
+                        <div class="life-item">
+                            <h4>7. Desarrollo y Producción</h4>
+                            <p><strong>En desarrollo:</strong> Control de versiones, revisión de código fuente, pruebas de seguridad/calidad y protección de datos de prueba.</p>
+                            <p><strong>En producción:</strong> Restricción de permisos administrativos, aprobación de cambios, monitoreo constante y protección de bases de datos.</p>
+                        </div>
+
+                        <div class="life-item">
+                            <h4>8. Controles de Procesamiento</h4>
+                            <p>Garantizan que los datos ingresados se procesen de forma completa, correcta y autorizada sin alteraciones. Incluyen validación de datos, comprobación de formatos, conciliación y revisión de registros rechazados.</p>
+                        </div>
+
+                        <div class="life-item">
+                            <h4>9. Controles de Operación</h4>
+                            <p>Supervisan actividades diarias para mantener continuidad y detectar fallas a tiempo: copias de seguridad, monitoreo de rendimiento, supervisión de servidores/redes, gestión de incidentes y tareas automáticas.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =========================================================
+                 BLOQUE 2: APLICACIÓN Y GESTIÓN DE RIESGOS
+                 ========================================================= -->
+            <section id="bloque-aplicacion" class="content-block">
+                <header class="block-header">
+                    <span class="eyebrow">Bloque 02</span>
+                    <h1>Aplicación y Gestión de Riesgos</h1>
+                    <p>Identificación de amenazas en estaciones de trabajo, laboratorios y diseño por entornos.</p>
+                </header>
+
+                <!-- 10. Riesgos en microcomputadores -->
+                <div class="section-box">
+                    <h2>10. Riesgos asociados al uso de microcomputadores</h2>
+                    <p class="subtitle-text">Computadoras de escritorio, laptops y estaciones de trabajo están expuestas a vulnerabilidades críticas:</p>
+                    <div class="risk-chips">
+                        <div class="chip-box">
+                            <strong>🔓 Falta de seguridad física</strong>
+                            <span>Robo, extravío o uso por personas sin autorización.</span>
+                        </div>
+                        <div class="chip-box">
+                            <strong>🎣 Malware y phishing</strong>
+                            <span>Descarga de archivos maliciosos o enlaces fraudulentos.</span>
+                        </div>
+                        <div class="chip-box">
+                            <strong>💾 Respaldos deficientes</strong>
+                            <span>Guardar datos solo en disco local provoca pérdidas ante fallas.</span>
+                        </div>
+                        <div class="chip-box">
+                            <strong>⚠️ Software no autorizado</strong>
+                            <span>Programas sin licencia o desactualizados aumentan brechas.</span>
+                        </div>
+                        <div class="chip-box">
+                            <strong>📤 Fuga de información</strong>
+                            <span>Copiar datos confidenciales en USB o cuentas personales.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11. Laboratorio de informática -->
+                <div class="section-box">
+                    <h2>11. Controles de seguridad en un laboratorio de informática</h2>
+                    <div class="lab-grid">
+                        <div class="lab-col">
+                            <h4>🏢 Controles Físicos</h4>
+                            <ul>
+                                <li>Cerraduras y restricciones de acceso para evitar intrusos.</li>
+                                <li>Climatización para prevenir sobrecalentamiento de equipos.</li>
+                                <li>Cámaras de vigilancia y extintores para emergencias.</li>
+                            </ul>
+                        </div>
+                        <div class="lab-col">
+                            <h4>💻 Controles Lógicos</h4>
+                            <ul>
+                                <li>Cuentas con permisos limitados para impedir cambios.</li>
+                                <li>Software de restauración (ej. Deep Freeze) y antivirus.</li>
+                                <li>Firewalls y filtros de contenido en la red institucional.</li>
+                            </ul>
+                        </div>
+                        <div class="lab-col warning-col">
+                            <h4>⚡ Riesgos Identificados</h4>
+                            <ul>
+                                <li>Infecciones por malware vía memorias USB personales.</li>
+                                <li>Fluctuaciones de voltaje o cortes sin respaldo UPS.</li>
+                                <li>Exposición de datos por dejar sesiones personales abiertas.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 12. Tabla Interactiva de Clasificación -->
+                <div class="section-box">
+                    <div class="table-header-flex">
+                        <div>
+                            <h2>12. Clasificación de controles según su función</h2>
+                            <p class="subtitle-text">Filtra los controles para visualizar rápidamente su categoría operativa.</p>
+                        </div>
+                        <div class="filter-buttons">
+                            <button class="filter-btn active" data-filter="all">Todos</button>
+                            <button class="filter-btn" data-filter="Preventivo">Preventivos</button>
+                            <button class="filter-btn" data-filter="Detectivo">Detectivos</button>
+                            <button class="filter-btn" data-filter="Correctivo">Correctivos</button>
+                        </div>
+                    </div>
+
+                    <table class="styled-table" id="controlsTable">
+                        <thead>
+                            <tr>
+                                <th>Control de Seguridad</th>
+                                <th>Clasificación Funcional</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr data-type="Preventivo">
+                                <td>Antivirus</td>
+                                <td><span class="status-badge prev-badge">Preventivo</span></td>
+                            </tr>
+                            <tr data-type="Correctivo">
+                                <td>Copia de seguridad</td>
+                                <td><span class="status-badge corr-badge">Correctivo</span></td>
+                            </tr>
+                            <tr data-type="Detectivo">
+                                <td>Cámara de vigilancia</td>
+                                <td><span class="status-badge det-badge">Detectivo</span></td>
+                            </tr>
+                            <tr data-type="Detectivo">
+                                <td>Registro de accesos</td>
+                                <td><span class="status-badge det-badge">Detectivo</span></td>
+                            </tr>
+                            <tr data-type="Preventivo">
+                                <td>Firewall</td>
+                                <td><span class="status-badge prev-badge">Preventivo</span></td>
+                            </tr>
+                            <tr data-type="Correctivo">
+                                <td>Restauración de datos</td>
+                                <td><span class="status-badge corr-badge">Correctivo</span></td>
+                            </tr>
+                            <tr data-type="Detectivo">
+                                <td>Sistema de alarmas</td>
+                                <td><span class="status-badge det-badge">Detectivo</span></td>
+                            </tr>
+                            <tr data-type="Detectivo">
+                                <td>Monitoreo de red</td>
+                                <td><span class="status-badge det-badge">Detectivo</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 14. Diseño de controles en diferentes entornos -->
+                <div class="section-box">
+                    <h2>14. Diseño de controles de seguridad por entorno</h2>
+                    <div class="env-tabs">
+                        <button class="env-btn active" data-env="env-lab">🖥️ Laboratorio Universitario</button>
+                        <button class="env-btn" data-env="env-lms">🎓 Plataforma Virtual (LMS)</button>
+                        <button class="env-btn" data-env="env-bib">📚 Biblioteca Digital</button>
+                    </div>
+
+                    <div id="env-lab" class="env-panel active">
+                        <div class="env-grid">
+                            <div><strong>Control Físico:</strong> Lectores de carné, cámaras de vigilancia y sistemas UPS.</div>
+                            <div><strong>Control Lógico:</strong> Cuentas sin permisos administrativos, antivirus y bloqueo de USB no autorizados.</div>
+                            <div><strong>Control Administrativo:</strong> Reglamentos de uso, registros de asistencia y asignación de responsabilidades.</div>
+                            <div><strong>Control Correctivo:</strong> Restauración con imágenes limpias de sistema y reemplazo de periféricos dañados.</div>
+                        </div>
+                    </div>
+
+                    <div id="env-lms" class="env-panel">
+                        <div class="env-grid">
+                            <div><strong>Control Físico:</strong> Servidores en centros de datos con climatización, acceso restringido y respaldo eléctrico.</div>
+                            <div><strong>Control Lógico:</strong> Autenticación multifactor (MFA), permisos por roles, cifrado HTTPS y protección web.</div>
+                            <div><strong>Control Administrativo:</strong> Políticas de contraseñas, gestión de cuentas de alumnos/docentes y aprobación de cambios.</div>
+                            <div><strong>Control Correctivo:</strong> Restauración de bases de datos y cursos mediante backups y parcheo rápido.</div>
+                        </div>
+                    </div>
+
+                    <div id="env-bib" class="env-panel">
+                        <div class="env-grid">
+                            <div><strong>Control Físico:</strong> Protección de servidores con controles de acceso, sistemas contra incendios y UPS.</div>
+                            <div><strong>Control Lógico:</strong> Autenticación institucional, control de descargas, protección de BD y logs de acceso.</div>
+                            <div><strong>Control Administrativo:</strong> Acuerdos de licenciamiento editorial, políticas de uso aceptable y auditorías periódicas.</div>
+                            <div><strong>Control Correctivo:</strong> Restauración del repositorio digital por copias de seguridad y revocación de cuentas vulneradas.</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =========================================================
+                 BLOQUE 3: CASOS DE SEGURIDAD INFORMÁTICA
+                 ========================================================= -->
+            <section id="bloque-casos" class="content-block">
+                <header class="block-header">
+                    <span class="eyebrow">Bloque 03</span>
+                    <h1>Casos de Seguridad Informática</h1>
+                    <p>Respuesta ante ataques de ransomware, el papel del factor humano y brechas históricas.</p>
+                </header>
+
+                <!-- 13. Caso de estudio: Ransomware -->
+                <div class="section-box alert-accent">
+                    <h2>13. Caso de estudio: Ataque de Ransomware</h2>
+                    <p>El <strong>ransomware</strong> bloquea el acceso a archivos o sistemas mediante cifrado, exigiendo un pago económico a cambio de una supuesta herramienta de recuperación. Provoca pérdida de datos, interrupciones operativas y graves daños económicos.</p>
+
+                    <div class="timeline-grid" style="margin-top: 1.25rem;">
+                        <div class="time-card prev">
+                            <h4>Controles Preventivos</h4>
+                            <ul>
+                                <li>Mantener SO y programas actualizados.</li>
+                                <li>Filtros antispam y protección de correo.</li>
+                                <li>Antivirus y herramientas EDR al día.</li>
+                                <li>Limitar permisos de administrador.</li>
+                                <li>Capacitar al personal contra enlaces sospechosos.</li>
+                            </ul>
+                        </div>
+                        <div class="time-card det">
+                            <h4>Controles Detectivos</h4>
+                            <ul>
+                                <li>Monitorear registros de actividad (logs).</li>
+                                <li>Detectar conexiones sospechosas con IDS.</li>
+                                <li>Identificar modificaciones masivas de archivos.</li>
+                                <li>Alertar comportamientos inusuales en la red.</li>
+                            </ul>
+                        </div>
+                        <div class="time-card corr">
+                            <h4>Controles Correctivos</h4>
+                            <ul>
+                                <li>Restaurar información con copias de seguridad.</li>
+                                <li>Activar planes de recuperación ante desastres.</li>
+                                <li>Eliminar el malware de equipos afectados.</li>
+                                <li>Aplicar parches para cerrar vulnerabilidades.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="auditor-role-banner">
+                        <strong>🔍 Rol del auditor de sistemas después de un ataque:</strong> Debe investigar cómo ocurrió el incidente, identificar equipos afectados, determinar qué controles fallaron, evaluar si los procedimientos de recuperación funcionaron, verificar el cumplimiento normativo y emitir un informe con recomendaciones preventivas.
+                    </div>
+                </div>
+
+                <!-- 15. El factor humano -->
+                <div class="section-box">
+                    <h2>15. Importancia del comportamiento de los usuarios</h2>
+                    <p class="subtitle-text">Incluso con firewalls y cifrado avanzados, la seguridad pierde efectividad si los usuarios ignoran las políticas:</p>
+                    <div class="three-columns">
+                        <div class="human-card">
+                            <h4>🎭 La ingeniería social</h4>
+                            <p>Engaño a trabajadores para obtener contraseñas, códigos o datos confidenciales. Demuestra que la tecnología falla si alguien entrega sus credenciales voluntariamente.</p>
+                        </div>
+                        <div class="human-card">
+                            <h4>🔌 Herramientas no autorizadas</h4>
+                            <p>Evitar procedimientos por comodidad usando correos personales, memorias USB o apps externas expone los datos institucionales.</p>
+                        </div>
+                        <div class="human-card">
+                            <h4>🔓 Configuraciones inseguras</h4>
+                            <p>No cambiar contraseñas predeterminadas, dejar sesiones abiertas o no revocar permisos de exempleados abre brechas críticas.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 16. Casos conocidos -->
+                <div class="section-box">
+                    <h2>16. Casos conocidos de fallas de seguridad</h2>
+                    <div class="cases-grid">
+                        <div class="case-card">
+                            <span class="year-tag">2020</span>
+                            <h4>Ataque a Twitter / X</h4>
+                            <p>Atacantes usaron ingeniería social telefónica para engañar a empleados y acceder a herramientas administrativas internas, comprometiendo cuentas públicas y evidenciando el riesgo del factor humano.</p>
+                        </div>
+                        <div class="case-card">
+                            <span class="year-tag">2022</span>
+                            <h4>Brecha de seguridad de Uber</h4>
+                            <p>Un atacante usó credenciales de un contratista y envió múltiples solicitudes MFA (fatiga de MFA) hasta que el usuario aprobó una, resaltando la urgencia de reportar accesos sospechosos.</p>
+                        </div>
+                        <div class="case-card">
+                            <span class="year-tag">2017</span>
+                            <h4>Caso Equifax</h4>
+                            <p>Una vulnerabilidad conocida en Apache Struts no fue corregida a tiempo con el parche disponible, desencadenando una de las mayores filtraciones financieras de la historia.</p>
+                        </div>
+                        <div class="case-card">
+                            <span class="year-tag">Cotidiano</span>
+                            <h4>Entornos académicos y laborales</h4>
+                            <p>Prácticas diarias de riesgo como anotar contraseñas en notas adhesivas, compartir cuentas personales o conectar memorias USB sin revisión de seguridad.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conclusión -->
+                <div class="conclusion-banner">
+                    <h2>Conclusión</h2>
+                    <p>Los controles en la Auditoría de Sistemas son esenciales para proteger los recursos tecnológicos y garantizar la disponibilidad de la información mediante mecanismos físicos, lógicos y administrativos.</p>
+                    <p>Sin embargo, la seguridad informática depende tanto de la tecnología como de la responsabilidad de las personas. Promover la capacitación, fijar políticas claras y mantener una supervisión constante permite identificar debilidades y construir un entorno informático seguro y confiable.</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="../js/Controles.js"></script>
+</body>
+</html>
